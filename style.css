@@ -1,3 +1,107 @@
+/* --- Use Case Subsite Styles --- */
+.usecase-hero {
+    position: relative;
+    text-align: center;
+    padding: 4.5rem 1rem 2.5rem 1rem;
+    background: linear-gradient(120deg, #00c6ff 0%, #0072ff 100%);
+    background-size: 200% 200%;
+    animation: gradientShift 8s ease infinite;
+    box-shadow: 0 8px 32px rgba(0, 114, 255, 0.18);
+    margin-bottom: 0;
+}
+.usecase-hero.support { background: linear-gradient(120deg, #00c6ff 0%, #00e1ff 100%); }
+.usecase-hero.analysis { background: linear-gradient(120deg, #0072ff 0%, #00c6ff 100%); }
+.usecase-hero.automation { background: linear-gradient(120deg, #00c6ff 0%, #00ffb8 100%); }
+.usecase-hero.content { background: linear-gradient(120deg, #00c6ff 0%, #ffb800 100%); }
+
+.usecase-hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 700px;
+    margin: 0 auto;
+}
+.usecase-hero-icon {
+    font-size: 3.5rem;
+    margin-bottom: 1.2rem;
+    animation: pulse 2s ease-in-out infinite;
+    display: inline-block;
+}
+.usecase-hero h1 {
+    margin: 0 0 0.7rem 0;
+    font-size: 2.4rem;
+    font-weight: 800;
+    color: #fff;
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.18);
+}
+.usecase-hero .tagline {
+    font-size: 1.2rem;
+    color: #eaffff;
+    opacity: 0.95;
+    margin: 0;
+}
+
+.usecase-detail-card {
+    background: rgba(255,255,255,0.04);
+    max-width: 520px;
+    margin: -2.5rem auto 2.5rem auto;
+    border-radius: 1.2rem;
+    box-shadow: 0 4px 24px rgba(0,198,255,0.10);
+    padding: 2.5rem 2rem 2rem 2rem;
+    text-align: center;
+    position: relative;
+    z-index: 3;
+    animation: scaleIn 1.2s cubic-bezier(.77,0,.18,1) 0.5s both;
+}
+.usecase-detail-card h2 {
+    font-size: 1.3rem;
+    color: #00c6ff;
+    margin-bottom: 1.5rem;
+    font-weight: 700;
+}
+.usecase-features {
+    display: flex;
+    flex-direction: column;
+    gap: 1.1rem;
+    margin-bottom: 2rem;
+}
+.usecase-feature {
+    background: rgba(0,198,255,0.07);
+    border-radius: 0.7rem;
+    padding: 1rem 1.2rem;
+    font-size: 1.08rem;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    gap: 0.7rem;
+    box-shadow: 0 2px 8px rgba(0,198,255,0.07);
+    transition: background 0.3s, box-shadow 0.3s;
+    font-weight: 500;
+}
+.usecase-feature span {
+    font-size: 1.4rem;
+    display: inline-block;
+}
+.usecase-feature:hover {
+    background: rgba(0,198,255,0.15);
+    box-shadow: 0 4px 16px rgba(0,198,255,0.13);
+}
+.back-link {
+    display: inline-block;
+    margin-top: 1.2rem;
+    color: #00c6ff;
+    background: none;
+    border: none;
+    font-size: 1.05rem;
+    text-decoration: none;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    transition: color 0.2s;
+    cursor: pointer;
+}
+.back-link:hover {
+    color: #0072ff;
+    text-decoration: underline;
+}
 body {
     margin: 0;
     font-family: 'Segoe UI', Arial, sans-serif;
